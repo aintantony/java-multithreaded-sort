@@ -1,0 +1,13 @@
+# IntelliJ / IDE
+.idea/
+*.iml
+
+# Java / Compilation
+*.class
+out/
+bin/
+
+# Linux / Pop!_OS specific
+.DS_Store
+.directory
+*~
